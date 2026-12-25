@@ -12,6 +12,8 @@ Trò chơi kể chuyện trên trình duyệt, khoảng 5 phút một lượt. N
 
 **Sản phẩm được thực hiện phục vụ mục đích học tập, không phải website, chiến dịch truyền thông hoặc công cụ tư vấn bảo hiểm chính thức của Generali Việt Nam.** Logo Generali cùng các tên Generali, Sống Như Ý và VITA – An Vui Như Ý 2.0 thuộc về Tập đoàn Generali. Logo lấy nguyên bản từ [generali.com](https://www.generali.com/), không chỉnh sửa, chỉ dùng trong phạm vi đồ án. Trò chơi không do Generali tài trợ, xác nhận hay ủy quyền.
 
+Bản đang chạy: **1.0.1**, ngày 25/12/2026, thêm phiếu cảm nhận ở màn kết quả.
+
 ## Trong kho này
 
 | Phần | Nội dung |
@@ -25,4 +27,4 @@ Nhạc của Axletree. Âm thanh có bản thu của kevp888 và Halleck trên F
 
 ## Dữ liệu của người chơi
 
-Trò chơi không có máy chủ, không cookie, không đo lường, không lưu gì sau khi đóng trang. Tên và lời hứa người chơi viết chỉ nằm trên trang và trên tấm ảnh họ tự lưu về. GitHub, nơi đặt trang, có ghi lại [địa chỉ IP của người truy cập vì lý do an ninh](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).
+Trò chơi không có máy chủ, không cookie, không đo lường, không lưu gì sau khi đóng trang. Tên và lời hứa người chơi viết chỉ nằm trên trang và trên tấm ảnh họ tự lưu về. Ở màn kết quả có lời mời **Chia sẻ cảm nhận**, mở một phiếu [Google Forms](https://forms.gle/HWWMuppdXgxno51E6) ở thẻ mới. Trả lời hay không là tùy người chơi, không ảnh hưởng việc lưu hay chia sẻ ảnh, và trò chơi không gửi tên, lời hứa hay lựa chọn nào sang phiếu. GitHub, nơi đặt trang, có ghi lại [địa chỉ IP của người truy cập vì lý do an ninh](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).
