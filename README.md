@@ -10,7 +10,7 @@ Mở bằng trình duyệt trên điện thoại hoặc máy tính, không cần
 
 Trò chơi kể chuyện trên trình duyệt, khoảng 5 phút một lượt. Người chơi mở một cuốn sách giấy nổi, đi qua một buổi chiều thứ Bảy có nhiều bất ngờ và mang về tấm bản đồ do chính các lựa chọn của mình vẽ nên. Chơi được bằng chuột, cảm ứng hoặc bàn phím, trên máy tính và điện thoại.
 
-**Sản phẩm được thực hiện phục vụ mục đích học tập, không phải website, chiến dịch truyền thông hoặc công cụ tư vấn bảo hiểm chính thức của Generali Việt Nam.** Các tên Generali, Sống Như Ý và VITA – An Vui Như Ý 2.0 thuộc về Generali. Trò chơi chỉ nhắc tên bằng chữ, không dùng logo.
+**Sản phẩm được thực hiện phục vụ mục đích học tập, không phải website, chiến dịch truyền thông hoặc công cụ tư vấn bảo hiểm chính thức của Generali Việt Nam.** Logo Generali cùng các tên Generali, Sống Như Ý và VITA – An Vui Như Ý 2.0 thuộc về Tập đoàn Generali. Logo lấy nguyên bản từ [generali.com](https://www.generali.com/), không chỉnh sửa, chỉ dùng trong phạm vi đồ án. Trò chơi không do Generali tài trợ, xác nhận hay ủy quyền.
 
 ## Trong kho này
 

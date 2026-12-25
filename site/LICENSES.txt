@@ -134,7 +134,13 @@ CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 ===== Pictures =====
 The paper cut-outs were generated with FLUX.2 [klein] 4B by Black Forest Labs (model licence: Apache-2.0), run locally, then cut, retouched and coloured for this game.
 The six travelling things and the suitcase were generated with OpenAI ImageGen, then cut and retouched.
-No logo and no picture by another person was used as a source.
+No logo and no picture by another person was used as a source for these pictures.
+
+===== Generali logo (art/generali.svg) =====
+The Generali name and logo are trademarks of the Generali Group. They are not covered by any licence in this file, and nobody receives a right to use them from this project.
+The file is the Generali Group's own, unchanged, taken on 25 December 2026 from
+https://www.generali.com/.resources/generalicom-templating-light/webresources/images/generali-logo-small.svg
+It is shown only as part of a university assignment about the brand. The game is an independent student project. It is not sponsored, endorsed or authorised by Generali.
 
 ===== Lettering =====
 The three typefaces are used as published, cut into Latin and Vietnamese files by Fontsource, with one change: in the Vietnamese file of Playpen Sans, the rule that takes the letter "đ" apart was removed, so that the letter stays whole in every browser. The changed file stays under the SIL Open Font License 1.1, printed below.
