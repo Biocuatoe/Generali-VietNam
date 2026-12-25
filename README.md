@@ -2,6 +2,12 @@
 
 *Ngày mai, theo cách của bạn.*
 
+## 🎮 [Trải nghiệm Hành trình Như Ý](https://biocuatoe.github.io/Generali-VietNam/)
+
+**<https://biocuatoe.github.io/Generali-VietNam/>**
+
+Mở bằng trình duyệt trên điện thoại hoặc máy tính, không cần cài đặt hay đăng nhập. Bật âm thanh để cảm nhận trọn vẹn.
+
 Trò chơi kể chuyện trên trình duyệt, khoảng 5 phút một lượt. Người chơi mở một cuốn sách giấy nổi, đi qua một buổi chiều thứ Bảy có nhiều bất ngờ và mang về tấm bản đồ do chính các lựa chọn của mình vẽ nên. Chơi được bằng chuột, cảm ứng hoặc bàn phím, trên máy tính và điện thoại.
 
 **Sản phẩm được thực hiện phục vụ mục đích học tập, không phải website, chiến dịch truyền thông hoặc công cụ tư vấn bảo hiểm chính thức của Generali Việt Nam.** Các tên Generali, Sống Như Ý và VITA – An Vui Như Ý 2.0 thuộc về Generali. Trò chơi chỉ nhắc tên bằng chữ, không dùng logo.
@@ -13,7 +19,7 @@ Trò chơi kể chuyện trên trình duyệt, khoảng 5 phút một lượt. N
 | `site/` | Trang tĩnh đã dựng xong. Mọi thứ người chơi nhận được đều nằm ở đây |
 | `site/LICENSES.txt` | Giấy phép và ghi công từng bản nhạc, âm thanh, hình ảnh, phông chữ, thư viện |
 | `check.mjs` | Soát thư mục `site` trước khi đưa lên, chạy bằng `node check.mjs` |
-| `.github/workflows/pages.yml` | Đưa `site` lên GitHub Pages. Khi kho còn riêng tư, chỉ bước soát chạy |
+| `.github/workflows/pages.yml` | Soát rồi đưa `site` lên GitHub Pages mỗi khi có thay đổi trên nhánh `main` |
 
 Nhạc của Axletree. Âm thanh có bản thu của kevp888 và Halleck trên Freesound. Cả ba theo giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), đã cắt ngắn và chỉnh âm lượng. Hình ảnh tạo bằng mô hình AI rồi chỉnh sửa cho trò chơi này.
 
